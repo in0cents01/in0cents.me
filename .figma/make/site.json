@@ -1,7 +1,8 @@
 {
-  "description": "A friendly greeting experience that welcomes visitors and makes it easy to say hello.",
+  "title": "Alex Sokol — Personal Notebook",
+  "description": "Alex Sokol’s personal notebook: projects, bicycle trips, and notes on making things for the web.",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,
