@@ -1,0 +1,10 @@
+{
+  "description": "A friendly greeting experience that welcomes visitors and makes it easy to say hello.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
