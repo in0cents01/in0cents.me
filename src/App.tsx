@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
+// TODO: replace these sample notes with my own writing
 const notes = [
   { title: 'Friendly: Social network for my friends', body: 'Most social apps are built to help you meet more people. Friendly is an experiment in doing the opposite: making it easier to keep up with the people you already know.' },
   { title: 'Bicycle Trips', body: 'A small log of the places I’ve been on two wheels. The best part of a long ride is usually the bit I didn’t plan.' },
@@ -18,6 +19,7 @@ const notes = [
   { title: 'Now', body: 'Writing small programs, going on longer rides, and making time to catch up with friends.' },
 ]
 
+// TODO: reaction counts are fake numbers
 const reactions = [
   { icon: '👍', label: 'Thumbs up', count: 3 },
   { icon: '😄', label: 'Smile', count: 1 },
@@ -27,6 +29,7 @@ const reactions = [
   { icon: '👀', label: 'Eyes', count: 3 },
 ]
 
+// TODO: sample comments, remove or connect a real comment service
 const comments = [
   { name: 'mira', initials: 'M', date: '2025-12-04', displayDate: 'Dec 4', body: 'Always glad to find another little corner of the web like this.', color: 'bg-[#4e6053]' },
   { name: 'justarizzz', initials: 'J', date: '2026-07-02', displayDate: 'Jul 2', body: 'Love the simplicity of this site. The bicycle notes were a great read!', color: 'bg-[#3c516b]' },
@@ -60,6 +63,7 @@ function Portrait() {
   )
 }
 
+// TODO: graph only has 2 fixed nodes, add more notes
 function Graph({ selected, onSelect, expanded = false }: { selected: number; onSelect: (index: number) => void; expanded?: boolean }) {
   return (
     <div className={`relative ${expanded ? 'h-[min(55vh,420px)]' : 'h-[250px]'}`}>
@@ -139,10 +143,11 @@ export default function App() {
   const title = note?.title ?? 'That Sothoun'
   const searching = query.trim().length > 0
   const filtered = notes.map((entry, index) => ({ ...entry, index })).filter((entry) => `${entry.title} ${entry.body}`.toLowerCase().includes(query.trim().toLowerCase()))
+  // TODO: all notes show the same date (Sep 14, 2026), give each note its own
   const visibleNotes = showAll || searching ? filtered : filtered.slice(0, 5)
 
   useEffect(() => {
-    document.title = isHome ? 'In0cents01' : `${title} — That Sothoun`
+    document.title = isHome ? 'In0cent01' : `${title} — That Sothoun`
     if (shouldFocus.current) {
       main.current?.focus({ preventScroll: true })
       main.current?.scrollIntoView({ block: 'start' })
@@ -167,10 +172,11 @@ export default function App() {
     notebook.current?.focus()
   }
 
+  // TODO: check links; Telegram label still says in0cents.me
   const contacts = [
     { title: 'Telegram', address: 'in0cents.me', href: 'https://t.me/thatsothoun', icon: <span className="text-telegram" aria-hidden="true">{'\uf1d8'}</span> },
-    { title: 'Email', address: 'in0cents01', href: 'mailto:thatsothounctrl01@gmail.com', icon: <svg aria-hidden="true" className="size-3.5" viewBox="0 0 16 16" fill="none" strokeWidth="2.6"><path stroke="#4285f4" d="M2 13V5" /><path stroke="#34a853" d="M14 13V5" /><path stroke="#ea4335" d="m2 4 6 5 6-5" /></svg> },
-    { title: 'GitHub', address: 'in0cents01', href: 'https://github.com/in0cent01', icon: <span aria-hidden="true">{'\uf09b'}</span> },
+    { title: 'Email', address: 'in0cent01', href: 'mailto:thatsothounctrl01@gmail.com', icon: <svg aria-hidden="true" className="size-3.5" viewBox="0 0 16 16" fill="none" strokeWidth="2.6"><path stroke="#4285f4" d="M2 13V5" /><path stroke="#34a853" d="M14 13V5" /><path stroke="#ea4335" d="m2 4 6 5 6-5" /></svg> },
+    { title: 'GitHub', address: 'in0cent01', href: 'https://github.com/in0cent01', icon: <span aria-hidden="true">{'\uf09b'}</span> },
   ]
 
   return (
@@ -179,7 +185,7 @@ export default function App() {
       <div className="mx-auto grid max-w-[90rem] items-start gap-x-7 gap-y-8 px-5 pt-7 pb-14 sm:px-8 md:grid-cols-[minmax(170px,0.29fr)_minmax(0,1fr)] md:pt-16 lg:gap-x-9 xl:grid-cols-[minmax(180px,256px)_minmax(0,1fr)_minmax(206px,256px)] xl:pt-[92px] min-[1540px]:px-0">
         <aside aria-label="Notebook" className="min-w-0 md:sticky md:top-8 md:max-h-[calc(100dvh-4rem)] md:overflow-auto md:px-1 md:-mx-1">
           <div className="flex items-center justify-between md:block">
-            <button type="button" onClick={() => select(-1)} className={`flex min-h-11 cursor-pointer items-center text-[30px] leading-none ${link}`}>In0cents01</button>
+            <button type="button" onClick={() => select(-1)} className={`flex min-h-11 cursor-pointer items-center text-[30px] leading-none ${link}`}>In0cent01</button>
             <button type="button" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} aria-pressed={dark} onClick={() => setDark(!dark)} className={`${iconButton} -ml-2 text-muted md:mt-1.5 md:mb-2`}><Icon name={dark ? 'moon' : 'sun'} className="size-[22px]" /></button>
           </div>
           <div role="search" className="relative mt-2 max-w-[224px]">
