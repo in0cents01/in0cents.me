@@ -1,7 +1,7 @@
 # RayuCode Project Context
 
 <!-- rayu:managed-start -->
-- Project: `figma-make-app`
+- Project: `dot`
 - Stack: TypeScript (pnpm)
 - Complementary scope: existing root instructions (`AGENTS.md`, `CLAUDE.md`) remain authoritative for workflow/policy; keep this file focused on Rayu-specific orientation and verification commands without duplicating them.
 - Top-level directories: `.github`, `public`, `src`
