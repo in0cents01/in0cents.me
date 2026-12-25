@@ -176,7 +176,7 @@ export default function App() {
   const contacts = [
     { title: 'Telegram', address: 'in0cents.me', href: 'https://t.me/thatsothoun', icon: <span className="text-telegram" aria-hidden="true">{'\uf1d8'}</span> },
     { title: 'Email', address: 'in0cent01', href: 'mailto:thatsothounctrl01@gmail.com', icon: <svg aria-hidden="true" className="size-3.5" viewBox="0 0 16 16" fill="none" strokeWidth="2.6"><path stroke="#4285f4" d="M2 13V5" /><path stroke="#34a853" d="M14 13V5" /><path stroke="#ea4335" d="m2 4 6 5 6-5" /></svg> },
-    { title: 'GitHub', address: 'in0cent01', href: 'https://github.com/in0cent01', icon: <span aria-hidden="true">{'\uf09b'}</span> },
+    { title: 'GitHub', address: 'in0cent01', href: 'https://github.com/in0cents01', icon: <span aria-hidden="true">{'\uf09b'}</span> },
   ]
 
   return (
