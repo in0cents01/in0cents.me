@@ -54,8 +54,8 @@ function Portrait() {
   const [failed, setFailed] = useState(false)
   return (
     <div className="relative size-40 overflow-hidden rounded-full bg-soft sm:size-[200px]">
-      <div aria-hidden="true" className="absolute inset-0 grid place-items-center text-4xl font-bold text-accent">AS</div>
-      {!failed && <img src="./portrait.webp" alt="Portrait of Alex Sokol" width="200" height="200" fetchPriority="high" onError={() => setFailed(true)} className="relative size-full object-cover" />}
+      <div aria-hidden="true" className="absolute inset-0 grid place-items-center text-4xl font-bold text-accent">TS</div>
+      {!failed && <img src="./portrait.webp" alt="Portrait of That Sothoun" width="200" height="200" fetchPriority="high" onError={() => setFailed(true)} className="relative size-full object-cover" />}
     </div>
   )
 }
@@ -66,7 +66,7 @@ function Graph({ selected, onSelect, expanded = false }: { selected: number; onS
       <svg aria-hidden="true" className="absolute inset-0 size-full" viewBox="0 0 100 100" preserveAspectRatio="none">
         <path d="M42 67 L70 52" stroke="var(--color-line)" strokeWidth="1" vectorEffect="non-scaling-stroke" />
       </svg>
-      {[{ title: 'Alex Sokol', index: -1, position: 'left-[70%] top-[52%]' }, { title: 'Verbose', index: 2, position: 'left-[42%] top-[67%]' }].map((node) => (
+      {[{ title: 'That Sothoun', index: -1, position: 'left-[70%] top-[52%]' }, { title: 'Verbose', index: 2, position: 'left-[42%] top-[67%]' }].map((node) => (
         <button key={node.index} type="button" onClick={() => onSelect(node.index)} aria-current={selected === node.index ? 'page' : undefined} className={`group absolute flex min-h-11 -translate-x-1/2 -translate-y-1/2 cursor-pointer flex-col items-center justify-center rounded px-2 font-sans text-[12px] leading-4 text-muted ${node.position}`}>
           <span className="absolute bottom-[calc(50%+2px)] whitespace-nowrap group-hover:underline">{node.title}</span>
           <span className={`size-2 rounded-full border border-surface ${selected === node.index ? 'bg-accent' : 'bg-node'}`} />
@@ -136,13 +136,13 @@ export default function App() {
   const shouldFocus = useRef(false)
   const isHome = selected === -1
   const note = notes[selected]
-  const title = note?.title ?? 'Alex Sokol'
+  const title = note?.title ?? 'That Sothoun'
   const searching = query.trim().length > 0
   const filtered = notes.map((entry, index) => ({ ...entry, index })).filter((entry) => `${entry.title} ${entry.body}`.toLowerCase().includes(query.trim().toLowerCase()))
   const visibleNotes = showAll || searching ? filtered : filtered.slice(0, 5)
 
   useEffect(() => {
-    document.title = isHome ? 'Alex Sokol — Personal Notebook' : `${title} — Alex Sokol`
+    document.title = isHome ? 'In0cents01' : `${title} — That Sothoun`
     if (shouldFocus.current) {
       main.current?.focus({ preventScroll: true })
       main.current?.scrollIntoView({ block: 'start' })
@@ -169,7 +169,7 @@ export default function App() {
 
   const contacts = [
     { title: 'Telegram', address: 'in0cents.me', href: 'https://t.me/thatsothoun', icon: <span className="text-telegram" aria-hidden="true">{'\uf1d8'}</span> },
-    { title: 'Email', address: 'in0cents01', href: 'thatsothounctrl01@gmail.com', icon: <svg aria-hidden="true" className="size-3.5" viewBox="0 0 16 16" fill="none" strokeWidth="2.6"><path stroke="#4285f4" d="M2 13V5" /><path stroke="#34a853" d="M14 13V5" /><path stroke="#ea4335" d="m2 4 6 5 6-5" /></svg> },
+    { title: 'Email', address: 'in0cents01', href: 'mailto:thatsothounctrl01@gmail.com', icon: <svg aria-hidden="true" className="size-3.5" viewBox="0 0 16 16" fill="none" strokeWidth="2.6"><path stroke="#4285f4" d="M2 13V5" /><path stroke="#34a853" d="M14 13V5" /><path stroke="#ea4335" d="m2 4 6 5 6-5" /></svg> },
     { title: 'GitHub', address: 'in0cents01', href: 'https://github.com/in0cent01', icon: <span aria-hidden="true">{'\uf09b'}</span> },
   ]
 
@@ -179,7 +179,7 @@ export default function App() {
       <div className="mx-auto grid max-w-[90rem] items-start gap-x-7 gap-y-8 px-5 pt-7 pb-14 sm:px-8 md:grid-cols-[minmax(170px,0.29fr)_minmax(0,1fr)] md:pt-16 lg:gap-x-9 xl:grid-cols-[minmax(180px,256px)_minmax(0,1fr)_minmax(206px,256px)] xl:pt-[92px] min-[1540px]:px-0">
         <aside aria-label="Notebook" className="min-w-0 md:sticky md:top-8 md:max-h-[calc(100dvh-4rem)] md:overflow-auto md:px-1 md:-mx-1">
           <div className="flex items-center justify-between md:block">
-            <button type="button" onClick={() => select(-1)} className={`flex min-h-11 cursor-pointer items-center text-[30px] leading-none ${link}`}>y9san9</button>
+            <button type="button" onClick={() => select(-1)} className={`flex min-h-11 cursor-pointer items-center text-[30px] leading-none ${link}`}>In0cents01</button>
             <button type="button" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} aria-pressed={dark} onClick={() => setDark(!dark)} className={`${iconButton} -ml-2 text-muted md:mt-1.5 md:mb-2`}><Icon name={dark ? 'moon' : 'sun'} className="size-[22px]" /></button>
           </div>
           <div role="search" className="relative mt-2 max-w-[224px]">
