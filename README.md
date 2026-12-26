@@ -14,11 +14,11 @@
 
 ---
 
-## ✨ Overview
+##  Overview
 
 A lightweight, statically built site that feels like a reading room: browse random notes, follow their connections in a graph view, and leave reactions or comments (client-side sample content for now).
 
-## 🚀 Features
+##  Features
 
 - **Profile page** — short bio, expandable "more info", and contact links (Telegram, Email, GitHub)
 - **Notes** — searchable list with "see more" and a dedicated reading view
@@ -28,7 +28,7 @@ A lightweight, statically built site that feels like a reading room: browse rand
 - **Theming** — light / dark toggle driven by CSS custom properties (`data-theme`)
 - **Interactions** — reaction and comment UI backed by sample data in `src/App.tsx`
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer      | Choice                                                 |
 | ---------- | ------------------------------------------------------ |
@@ -39,7 +39,7 @@ A lightweight, statically built site that feels like a reading room: browse rand
 | Formatting | oxfmt                                                  |
 | Deployment | GitHub Pages via GitHub Actions                        |
 
-## 🏁 Getting Started
+##  Getting Started
 
 **Requirements:** Node.js 22 and pnpm 10 (pinned in `.mise.toml`). If you use [mise](https://mise.jdx.dev/), run `mise install` to get both.
 
@@ -52,30 +52,5 @@ pnpm preview  # preview the production build
 pnpm format   # format source files with oxfmt
 ```
 
-## 📁 Project Structure
-
-```text
-.
-├── public/               # static assets, fonts, icons
-├── src/
-│   ├── App.tsx           # main app: profile, notes, graph, comments
-│   ├── main.tsx          # React entrypoint
-│   └── index.css         # Tailwind import + theme tokens
-├── index.html            # Vite HTML shell
-├── vite.config.ts        # Vite + React + Tailwind configuration
-└── .github/workflows/    # GitHub Pages deployment
 ```
 
-## 📝 Notes and Data
-
-Notes, contacts, reactions, and comments live as plain arrays and objects at the top of `src/App.tsx`. They are static sample content — search, selection, and reaction toggling all work client-side only, and there is no backend yet. Several `TODO` comments in `App.tsx` mark placeholder content and links to replace.
-
-## 🎨 Styling
-
-Global theme tokens are defined in `src/index.css` under `@theme` (light) and `[data-theme='dark']` (dark). Style components with Tailwind utility classes in JSX, and keep global element styles inside `@layer base`.
-
-## 🌐 Deployment
-
-Every push to `main` (or a manual run of the workflow) triggers `.github/workflows/deploy-pages.yml`. It installs dependencies, builds with `FIGMA_PUBLIC_URL` set from the Pages base path, and deploys `dist/` to GitHub Pages.
-
-**Live site:** <https://in0cents01.github.io/in0cents.me/>
