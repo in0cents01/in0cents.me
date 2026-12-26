@@ -12,34 +12,8 @@
 
 ---
 
-##  Overview
-
-A lightweight, statically built site that feels like a reading room: browse random notes, follow their connections in a graph view, and leave reactions or comments (client-side sample content for now).
-
-##  Features
-
-- **Profile page** — short bio, expandable "more info", and contact links (Telegram, Email, GitHub)
-- **Notes** — searchable list with "see more" and a dedicated reading view
-- **Navigation** — previous / next / webring links between notes
-- **Graph view** — sidebar preview with an expanded modal dialog
-- **Reading experience** — table of contents and smooth-scroll anchors
-- **Theming** — light / dark toggle driven by CSS custom properties (`data-theme`)
-- **Interactions** — reaction and comment UI backed by sample data in `src/App.tsx`
-
-##  Tech Stack
-
-| Layer      | Choice                                                 |
-| ---------- | ------------------------------------------------------ |
-| Framework  | React 19 + TypeScript                                  |
-| Build tool | Vite 8 with `@vitejs/plugin-react`                     |
-| Styling    | Tailwind CSS v4 via `@tailwindcss/vite`                |
-| Font       | Self-hosted Iosevka Nerd webfont (`public/`)           |
-| Formatting | oxfmt                                                  |
-| Deployment | GitHub Pages via GitHub Actions                        |
 
 ##  Getting Started
-
-**Requirements:** Node.js 22 and pnpm 10 (pinned in `.mise.toml`). If you use [mise](https://mise.jdx.dev/), run `mise install` to get both.
 
 ```bash
 pnpm install
