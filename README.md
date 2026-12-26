@@ -2,8 +2,6 @@
 
 # in0cents.me
 
-**Personal notebook of That Sothoun (`in0cents01`)** — a small, statically built corner of the web for notes, profiles, and ideas.
-
 [![Live Site](https://img.shields.io/badge/live-in0cents.me-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://in0cents01.github.io/in0cents.me/)
 [![React 19](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
