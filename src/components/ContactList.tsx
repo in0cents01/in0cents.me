@@ -9,11 +9,10 @@ type Contact = {
   icon: ReactNode
 }
 
-// TODO: check links; Telegram label still says in0cents.me
 const contacts: Contact[] = [
   {
     title: 'Telegram',
-    address: 'in0cents.me',
+    address: 'thatsothoun',
     href: 'https://t.me/thatsothoun',
     icon: (
       <span className="text-telegram" aria-hidden="true">
@@ -41,7 +40,7 @@ const contacts: Contact[] = [
   },
   {
     title: 'GitHub',
-    address: 'in0cent01',
+    address: 'in0cents01',
     href: 'https://github.com/in0cents01',
     icon: <span aria-hidden="true">{'\uf09b'}</span>,
   },

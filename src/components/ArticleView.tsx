@@ -8,6 +8,8 @@ type ArticleViewProps = {
   title: string
   isHome: boolean
   note?: Note
+  more: boolean
+  onToggleMore: () => void
   onPrev: () => void
   onNext: () => void
   onBrowseAll: () => void
@@ -18,6 +20,8 @@ export default function ArticleView({
   title,
   isHome,
   note,
+  more,
+  onToggleMore,
   onPrev,
   onNext,
   onBrowseAll,
@@ -53,7 +57,7 @@ export default function ArticleView({
         </button>
       </nav>
       {isHome ? (
-        <HomeView title={title} />
+        <HomeView title={title} more={more} onToggleMore={onToggleMore} />
       ) : (
         note && <NoteView note={note} onBackHome={onBackHome} />
       )}

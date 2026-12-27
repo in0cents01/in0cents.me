@@ -23,6 +23,3 @@ pnpm build    # build for production into dist/
 pnpm preview  # preview the production build
 pnpm format   # format source files with oxfmt
 ```
-
-```
-

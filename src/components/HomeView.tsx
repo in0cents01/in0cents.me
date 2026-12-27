@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { link } from '@/lib/styles'
 import ContactList from './ContactList'
 import Discussion from './Discussion'
@@ -6,11 +5,11 @@ import Portrait from './Portrait'
 
 type HomeViewProps = {
   title: string
+  more: boolean
+  onToggleMore: () => void
 }
 
-export default function HomeView({ title }: HomeViewProps) {
-  const [more, setMore] = useState(false)
-
+export default function HomeView({ title, more, onToggleMore }: HomeViewProps) {
   return (
     <>
       <div className="mt-5 mb-9 sm:mt-6">
@@ -27,7 +26,7 @@ export default function HomeView({ title }: HomeViewProps) {
           type="button"
           aria-expanded={more}
           aria-controls="more-about"
-          onClick={() => setMore(!more)}
+          onClick={onToggleMore}
           className={`cursor-pointer rounded-sm bg-soft ${link}`}
         >
           {more ? 'Less info ↑' : 'More useless info…'}

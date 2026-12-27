@@ -8,11 +8,12 @@ import { useTheme } from '@/hooks/useTheme'
 import { link } from '@/lib/styles'
 
 export default function App() {
-  const { dark, theme, toggleTheme } = useTheme()
+  const { dark, toggleTheme } = useTheme()
   const [selected, setSelected] = useState(-1)
   const [query, setQuery] = useState('')
   const [showAll, setShowAll] = useState(false)
   const [mobileNotes, setMobileNotes] = useState(false)
+  const [more, setMore] = useState(false)
   const mainRef = useRef<HTMLElement>(null)
   const notebookRef = useRef<HTMLInputElement>(null)
   const graphDialogRef = useRef<HTMLDialogElement>(null)
@@ -57,7 +58,7 @@ export default function App() {
   }
 
   return (
-    <div data-theme={theme} className="min-h-screen bg-surface text-ink">
+    <div className="min-h-screen bg-surface text-ink">
       <a
         href="#main"
         className={`sr-only z-10 bg-panel p-3 focus:not-sr-only focus:absolute ${link}`}
@@ -86,6 +87,8 @@ export default function App() {
             title={title}
             isHome={isHome}
             note={note}
+            more={more}
+            onToggleMore={() => setMore(!more)}
             onPrev={selectPrevious}
             onNext={selectNext}
             onBrowseAll={openNotebook}
