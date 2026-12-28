@@ -6,6 +6,7 @@ type NoteViewProps = {
   onBackHome: () => void
 }
 
+
 export default function NoteView({ note, onBackHome }: NoteViewProps) {
   return (
     <>
