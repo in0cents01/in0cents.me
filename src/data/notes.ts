@@ -10,6 +10,8 @@ export type NoteEntry = Note & {
 
 // TODO: replace these sample notes with my own writing
 export const notes: Note[] = [
+
+
   {
     title: 'Project',
     body: 'Things I’m building, with the code in the open.',
