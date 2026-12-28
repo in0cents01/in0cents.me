@@ -30,14 +30,13 @@ cd in0cents.me
 pnpm install
 pnpm dev
 ```
-
-| Command          | Description                        |
-| ---------------- | ---------------------------------- |
-| `pnpm dev`       | Start the development server       |
-| `pnpm build`     | Build for production into `dist/`  |
-| `pnpm preview`   | Preview the production build       |
-| `pnpm typecheck` | Check types without emitting files |
-| `pnpm format`    | Format the code with oxfmt         |
+```bash
+pnpm dev        
+pnpm build     
+pnpm preview   
+pnpm typecheck  
+pnpm format     
+```
 
 ## Editing Content
 
@@ -53,13 +52,7 @@ pnpm dev
 
 Every push to `main` runs the GitHub Actions workflow, which type-checks, builds and deploys the site to GitHub Pages. You can also run it manually from the **Actions** tab.
 
-## Roadmap
 
-- [ ] Replace the sample notes with real writing
-- [ ] Give each note its own date
-- [ ] Add more nodes to the graph view
-- [ ] Connect real comments and reactions, or remove them
-
-## Credits
+## Font
 
 The [Iosevka](https://github.com/be5invis/Iosevka) font is licensed under the SIL Open Font License 1.1. See [`public/iosevka-license.txt`](public/iosevka-license.txt).
